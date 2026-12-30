@@ -1,5 +1,7 @@
 # Review Your Human, In One Line
 
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
 [![make.fun](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b)
 [![rank](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/backburner036-prog/review-your-human-one-line/rank.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b)
 [![reward](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/backburner036-prog/review-your-human-one-line/reward.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b)
